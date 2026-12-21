@@ -1,0 +1,53 @@
+{
+  "mode": "recheck",
+  "language": "en",
+  "title": "Workshop attendance · practice check of v2",
+  "scope": "Fictional comments.md, original.md and revised.md, including both summaries.",
+  "limits": "Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.",
+  "impact": "major",
+  "assessment": "The abstract now gives the correct comparison. The conclusion still makes the original causal claim.",
+  "first": "Revise the conclusion and recheck the two summaries together.",
+  "comments": [
+    {
+      "id": "C1.1",
+      "original": "Reviewer 1, comment 1. State the group counts and the absolute difference in the abstract.",
+      "reply": "The abstract now reports both counts, denominators, proportions and the absolute difference.",
+      "where": "revised.md, Abstract and Results table"
+    },
+    {
+      "id": "C1.2",
+      "original": "Reviewer 1, comment 2. Remove causal wording throughout, including the conclusion, and clarify that attendance was voluntary.",
+      "reply": "The abstract and methods describe self-selection. The conclusion still says that the workshop increased submission by 20%.",
+      "where": "revised.md, Abstract, Methods and Conclusion"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "refs": [
+        "C1.1"
+      ],
+      "priority": "P1",
+      "kind": "text",
+      "status": "verified",
+      "target": "Abstract",
+      "action": "Report counts and the absolute difference.",
+      "check": "Both counts, denominators and the 20-point gap match the table.",
+      "replacement": "In this self-selected sample, 42 of 60 attendees (70%) and 30 of 60 nonattendees (50%) submitted on time, a difference of 20 percentage points.",
+      "proof": "revised.md, Abstract gives 42 of 60 and 30 of 60 with a difference of 20 percentage points, in agreement with Results."
+    },
+    {
+      "id": "T2",
+      "refs": [
+        "C1.2"
+      ],
+      "priority": "P1",
+      "kind": "text",
+      "status": "partial",
+      "target": "Abstract, methods and conclusion",
+      "action": "Describe self-selection and remove causal language.",
+      "check": "All summaries describe observed proportions in groups formed by choice.",
+      "need": "Replace the last sentence in the conclusion, then compare it with the abstract and results again."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "mode": "response",
+  "language": "en",
+  "title": "Workshop attendance · practice reply before revision",
+  "scope": "Fictional comments.md and original.md only.",
+  "limits": "No revision was supplied at this stage. The replies describe planned changes.",
+  "impact": "major",
+  "assessment": "Two comments concern how readers interpret the same comparison.",
+  "first": "Correct the scale and the causal wording together, then check the conclusion separately.",
+  "comments": [
+    {
+      "id": "C1.1",
+      "original": "Reviewer 1, comment 1. State the group counts and the absolute difference in the abstract.",
+      "reply": "We will report 42/60 (70%) and 30/60 (50%) in the abstract and state that the absolute difference was 20 percentage points.",
+      "where": "Results table in v1. Abstract edit planned."
+    },
+    {
+      "id": "C1.2",
+      "original": "Reviewer 1, comment 2. Remove causal wording throughout, including the conclusion, and clarify that attendance was voluntary.",
+      "reply": "We will state that participants chose whether to attend and describe the observed proportions without attributing the difference to attendance.",
+      "where": "Methods in v1. Abstract and conclusion edits planned."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "refs": [
+        "C1.1"
+      ],
+      "priority": "P1",
+      "kind": "text",
+      "status": "drafted",
+      "target": "Abstract",
+      "action": "Report counts and the absolute difference.",
+      "check": "Both counts, denominators and the 20-point gap match the table.",
+      "replacement": "In this self-selected sample, 42 of 60 attendees (70%) and 30 of 60 nonattendees (50%) submitted on time, a difference of 20 percentage points."
+    },
+    {
+      "id": "T2",
+      "refs": [
+        "C1.2"
+      ],
+      "priority": "P1",
+      "kind": "text",
+      "status": "pending",
+      "target": "Abstract, methods and conclusion",
+      "action": "Describe self-selection and remove causal language.",
+      "check": "All summaries describe observed proportions in groups formed by choice."
+    }
+  ]
+}

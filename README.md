@@ -4,14 +4,24 @@
 
 [下载 v1.0.0 安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [技能说明](SKILL.md) · [English](#english)
 
+## 多语言使用教程 · User guides
+
+[教程总览与练习材料 · Start here](USAGE.md)　·　[下载离线教程 · Offline HTML](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+
+[简体中文](docs/usage/zh-CN.md) · [繁體中文](docs/usage/zh-TW.md) · [English](docs/usage/en.md) · [日本語](docs/usage/ja.md) · [한국어](docs/usage/ko.md) · [Español](docs/usage/es.md) · [Français](docs/usage/fr.md) · [Deutsch](docs/usage/de.md) · [Português (Brasil)](docs/usage/pt-BR.md)
+
+每个版本有 8 节、12 条可复制的指令。首次使用可试试[一句话快评](docs/usage/zh-CN.md#p01)。已有审稿信可直接看[逐条回复和修订复核](docs/usage/zh-CN.md#response)。
+
+Each guide includes 12 copyable prompts. Try the [one-sentence review](docs/usage/en.md#p01) or go straight to [reviewer responses and revision checks](docs/usage/en.md#response). The standalone HTML includes all nine editions and the fictional practice materials. Download it and open it in a browser.
+
 ## 安装
 
-下载上方 ZIP 并解压，将整个 `nature-review-pro` 文件夹放入 Codex 的 `skills` 目录。使用默认目录时，请确认文件路径如下。
+下载上方 ZIP 并解压，将整个 `nature-review-pro` 文件夹放入 Codex 的 `skills` 目录。按 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) 选择一个位置。个人安装可使用下列路径。
 
-- Windows　`%USERPROFILE%\.codex\skills\nature-review-pro\SKILL.md`
-- macOS / Linux　`~/.codex/skills/nature-review-pro/SKILL.md`
+- Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
+- macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
 
-如果已设置 `CODEX_HOME`，请使用该目录下的 `skills` 文件夹。完成后重新启动 Codex，在新对话中输入 `$nature-review-pro` 并提供材料。
+只供单个项目使用时，可放入项目的 `.agents/skills/` 目录。若已能从 `~/.codex/skills` 或 `$CODEX_HOME/skills` 调用本技能，保留原位置即可。新开对话输入 `$nature-review-pro`，未显示时再重启 Codex。
 
 ## 使用示例
 
@@ -52,7 +62,7 @@ python -m pip install python-docx
 
 Nature Review Pro is a Codex skill for mock peer review, point-by-point responses and revision checks. It links each concern to a manuscript location, an action and a way to verify the change.
 
-Download the [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip), extract the `nature-review-pro` folder into `~/.codex/skills/` or `$CODEX_HOME/skills/`, then restart Codex. Attach your materials in a new conversation and try this prompt.
+Download the [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip), extract the `nature-review-pro` folder into `~/.agents/skills/` or the project’s `.agents/skills/` directory, as described in the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Keep any working installation in `$CODEX_HOME/skills`. Restart Codex if the skill does not appear. Attach your materials in a new conversation and try this prompt.
 
 > $nature-review-pro Review this manuscript and its figures. Check the main claims against the reported results, flag any evidence you could not verify, and suggest replacement wording in order of priority. Write the report in English.
 
