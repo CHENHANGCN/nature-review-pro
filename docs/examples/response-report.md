@@ -10,7 +10,7 @@ Two comments concern how readers interpret the same comparison.
 
 **Scope**　Fictional comments.md and original.md only.
 
-**Limits**　No revision was supplied at this stage. The replies describe planned changes.
+**Scope note**　No revision was supplied at this stage. The replies describe planned changes.
 
 ## Point-by-point response
 

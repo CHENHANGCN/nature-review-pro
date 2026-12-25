@@ -1,6 +1,6 @@
 # Nature Review Pro · 모의 심사부터 수정 원고 점검까지
 
-[사용 안내서](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [오프라인 안내서](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[사용 안내서](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [오프라인 안내서](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · **한국어** · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@
 
 ## 01　설치하고 처음 실행하기
 
-1. [v1.0.0 ZIP 파일](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip)을 풀고 `nature-review-pro` 폴더 전체를 옮깁니다. [Codex 스킬 안내서](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)를 참고해 개인용과 프로젝트용 경로 중 한 곳을 선택하세요.
+1. [v1.1.0 ZIP 파일](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip)을 풀고 `nature-review-pro` 폴더 전체를 옮깁니다. [Codex 스킬 안내서](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)를 참고해 개인용과 프로젝트용 경로 중 한 곳을 선택하세요.
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - 프로젝트 루트　`.agents/skills/nature-review-pro/SKILL.md`
@@ -66,7 +66,7 @@ $nature-review-pro 다음 가상 사례를 한국어로 짧게 검토하고 채�
 
 버전이 여러 개라면 파일명과 날짜를 지정하세요. 새로 독립 심사를 진행할 때는 이전 의견을 따로 보관합니다. 승인된 환경에서 비식별 자료를 사용하고 미공개 원고, 심사 서신, 개인정보는 공개 저장소나 Issues에 올리지 마세요. 모의 심사로 편집 결정을 예측할 수 없습니다.
 
-한국어 해설과 원고 언어의 수정 문장을 함께 요청할 수 있습니다. v1.0.0 보고서 스크립트의 고정 제목은 영어 `en` 또는 중국어 `zh` 중에서 선택합니다.
+한국어 해설과 원고 언어의 수정 문장을 함께 요청할 수 있습니다. v1.1.0 보고서 스크립트의 고정 제목은 영어 `en` 또는 중국어 `zh` 중에서 선택합니다.
 
 <a name="review"></a>
 

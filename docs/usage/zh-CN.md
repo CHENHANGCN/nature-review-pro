@@ -1,6 +1,6 @@
 # Nature Review Pro · 从模拟审稿到修订复核
 
-[使用教程](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [离线版](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[使用教程](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [离线版](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 **简体中文** · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@
 
 ## 01　安装与第一次试用
 
-1. 下载 [v1.0.0 安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip)，解压后保留整个 `nature-review-pro` 文件夹。按 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) 选择一个安装位置。个人目录或项目目录任选其一。
+1. 下载 [v1.1.0 安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip)，解压后保留整个 `nature-review-pro` 文件夹。按 [Codex 技能文档](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) 选择一个安装位置。个人目录或项目目录任选其一。
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - 项目目录　`.agents/skills/nature-review-pro/SKILL.md`
@@ -66,7 +66,7 @@ $nature-review-pro 请用中文在聊天中快评这句虚构摘要，不生成�
 
 有多个版本时写清文件名和日期。首次独立审读时把历史意见单独存放。只在获准的工作环境中使用脱敏材料，勿把稿件、审稿信或个人数据放进公开仓库或 Issues。模拟意见不代表期刊决定。
 
-聊天解释可指定语言。v1.0.0 的报告脚本仅支持中文 `zh` 和英文 `en` 两套固定标题。可要求中文解释、英文替换句，并指定报告模板语言。
+聊天解释可指定语言。v1.1.0 的报告脚本仅支持中文 `zh` 和英文 `en` 两套固定标题。可要求中文解释、英文替换句，并指定报告模板语言。
 
 <a name="review"></a>
 

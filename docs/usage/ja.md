@@ -1,6 +1,6 @@
 # Nature Review Pro · 模擬査読から改訂稿の確認まで
 
-[使い方](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [オフライン版](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[使い方](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [オフライン版](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · **日本語** · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@
 
 ## 01　インストールと動作確認
 
-1. [v1.0.0 の ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) を展開し、`nature-review-pro` フォルダーを丸ごと配置します。[Codex のスキルガイド](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) を参考に、個人用かプロジェクト用のどちらか一方を選びます。
+1. [v1.1.0 の ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) を展開し、`nature-review-pro` フォルダーを丸ごと配置します。[Codex のスキルガイド](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) を参考に、個人用かプロジェクト用のどちらか一方を選びます。
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - プロジェクトのルート　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ $nature-review-pro 次の架空の抄録を日本語で短く講評し、チャ�
 
 版が複数あればファイル名と日付を明記します。新たな独立査読では過去のコメントを分けて保管します。許可された環境で匿名化した資料を使い、未公開原稿や査読通知、個人情報を公開リポジトリや Issues に載せないでください。模擬査読から採否を予測することはできません。
 
-解説は日本語、修正文は原稿の言語で依頼できます。v1.0.0 の出力スクリプトで固定見出しに使える言語は英語 `en` と中国語 `zh` の2種類です。
+解説は日本語、修正文は原稿の言語で依頼できます。v1.1.0 の出力スクリプトで固定見出しに使える言語は英語 `en` と中国語 `zh` の2種類です。
 
 <a name="review"></a>
 

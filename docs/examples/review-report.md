@@ -2,7 +2,7 @@
 
 **Mock peer review**　Substantive revision
 
-The denominators make the descriptive comparison easy to check. Voluntary attendance leaves open an alternative explanation for the difference.
+On-time submission was 20 percentage points higher among attendees (70% versus 50%). Students chose whether to attend, so the comparison does not establish a workshop effect.
 
 **Priority**　Report both proportions and describe who chose to attend. Remove the causal claim in both sections.
 
@@ -10,15 +10,11 @@ The denominators make the descriptive comparison easy to check. Voluntary attend
 
 **Scope**　Fictional workshop study, original.md, abstract through conclusion. Single perspective.
 
-**Limits**　Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.
-
 ## R1   Evidence and interpretation
 
-The comparison is informative as a description of these participants.
+The table supports a comparison of submission rates between the two groups.
 
 **Strength**　Each participant contributes one outcome and the group sizes are given.
-
-**Scope**　Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.
 
 ### Major concerns
 

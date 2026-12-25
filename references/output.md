@@ -13,28 +13,28 @@
   "title": "稿件标题及版本",
   "setup": "isolated",
   "scope": "审阅了哪些正文、附件和图表",
-  "limits": "核到了哪一级证据，哪些判断还无法作出",
   "impact": "major",
-  "assessment": "给作者的简短总评和最值得保留的贡献",
+  "assessment": "稿件的具体贡献和支持判断的关键结果",
   "first": "应优先做的修改及原因",
   "consensus": [],
   "ruling": "不同意见如何取舍及证据",
   "audit": [
-    {"id":"A1","status":"checked","where":"表 1 与结果段","detail":"两组样本数之和与总人数相符。"}
+    {"id":"A1","status":"checked","where":"表 1 与结果段","detail":"干预组完成随访 43/50（86%），对照组 36/50（72%）。"}
   ],
   "tasks": [
     {"id":"T1","refs":["R1-M1"],"priority":"P1","kind":"text","status":"drafted",
-     "target":"摘要结论","action":"将因果判断限定为观察性关联。",
-     "check":"摘要和结果均说明人群与关联方向。","replacement":"示例中的具体修改句应按稿件填写。"}
+     "target":"摘要结果","action":"把模糊趋势改成表 1 中两组的实际完成率。",
+     "check":"组别顺序和百分比与表 1 一致。","replacement":"干预组和对照组的随访完成率分别为86%和72%。"}
   ]
 }
 ```
 
 - `language` 取 `zh` 或 `en`。每份 [评审文件](reviewer.md) 用一个 `--review` 传入，或将对象放入 `reviews` 数组。单份设 `single`，确实隔离时设 `isolated`，其余设 `shared`。`consensus` 可空，非空项为 `{"refs":["R1-M1","R2-m1"],"finding":"对同一问题的共同判断"}`。`ruling` 可选，优先讲分歧及不宜照用的建议。
+- `scope` 简记实际审读的材料和核查深度，全报告写一次。局部缺口就近写在相关 `audit` 或任务的 `need`。仅在影响整体判断时加 `limits`，指出受影响的结论和原因。个别评审另有阅读障碍可在其记录中加 `limits`。相同说明合并显示，原始记录保留。无内容的可选字段直接省略。
 - `audit` 至少有一项，包括实际核算或材料局限。`id` 用 A1、A2 递增。`status` 为 `checked / confirmed / uncertain / missing`，含义见 [核对与裁决](adjudication.md)。可选 `sources` 数组，每项含 `label` 和 `url`，就近标为有意义的引文标签与公开 HTTPS 链接，不猜测链接。核查不计作评审共识。
 - `tasks` 一行一个动作，可为空。`refs` 可含多个不同的评审意见、来信条目或核查编号。所有评审意见、来信条目和确认问题均须对应处置。`priority` 取 P0、P1、P2。`kind` 取 `text / figure / analysis / evidence / confirm / retain`。表内位置、动作、验收条件务求简洁，详细替换文字放 `replacement`。引文与菌名可用一对星号标斜体。不要重复抄录评审中已经适用的替换句。
 - `status` 取 `pending` 待处理、`drafted` 有草案、`check` 待确认、`partial` 部分解决、`verified` 已核实、`retained` 有据保留或 `deferred` 暂缓。待确认、部分解决和暂缓写 `need`。已核实和有据保留写 `proof`，前者还需 `--revised` 指向实际核对的修订稿。原先阻断核心论证的意见被降级时，以 `ruling` 和 `proof` 解释。自动校验只检查结构，证据的真实性仍需审读。
-- `impact` 取未解决任务的最高影响，P0 对应 `critical`，P1 对应 `major`，仅 P2 对应 `local`。全部核实或有据保留用 `clear`。材料不足以整体判断时用 `unknown` 并在 `limits` 说明。修订难度另看 `kind`。
+- `impact` 取未解决任务的最高影响，P0 对应 `critical`，P1 对应 `major`，仅 P2 对应 `local`。这三种情况须用 `first` 写首要动作。没有待处理问题用 `clear`，无需填写 `first`。材料不足以整体判断时用 `unknown`，须在 `limits` 说明具体缺口，`assessment` 写仍能确定的内容，`first` 可省略。修订难度另看 `kind`。
 
 ## 回复与复核
 

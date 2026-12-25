@@ -1,4 +1,4 @@
 interface:
   display_name: "Nature 综合审稿"
   short_description: "整合独立模拟评审、证据核查和逐条改写，生成带优先级的修订清单"
-  default_prompt: "请用 $nature-review-pro 审读这篇稿件，核对核心论断和图表，给出可直接采用的修改建议及优先顺序。"
+  default_prompt: "请用 $nature-review-pro 审读这篇稿件，先判断核心结论是否成立，结合原文和图表说明哪些表述值得保留，哪些需要优先修改，并给出具体改法。"

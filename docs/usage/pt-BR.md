@@ -1,6 +1,6 @@
 # Nature Review Pro · Da avaliação simulada à conferência do manuscrito revisado
 
-[Guia de uso](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [Guia offline](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[Guia de uso](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [Guia offline](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · **Português (Brasil)**
 
@@ -31,7 +31,7 @@ Experimente primeiro com uma frase fictícia. As seções 1 e 2 explicam a insta
 
 ## 01　Instalação e primeiro teste
 
-1. Baixe o [ZIP da versão 1.0.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) e extraia a pasta `nature-review-pro` inteira. Escolha um local pessoal ou específico do projeto conforme o [guia de habilidades do Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
+1. Baixe o [ZIP da versão 1.1.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) e extraia a pasta `nature-review-pro` inteira. Escolha um local pessoal ou específico do projeto conforme o [guia de habilidades do Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - Raiz do projeto　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ causalidade. Sugira uma frase em inglês para substituir a original.
 
 Indique o nome do arquivo e a data da versão. Guarde os pareceres anteriores separadamente para a primeira leitura independente. Use material desidentificado em ambiente autorizado. Mantenha originais inéditos, cartas de avaliação e dados pessoais fora do repositório público e das Issues. A simulação não prevê a decisão editorial.
 
-Peça explicações em português e sugestões de texto na língua do manuscrito. Para os títulos fixos dos relatórios, o exportador da versão 1.0.0 aceita inglês (`en`) ou chinês (`zh`). Escolha um deles ao solicitar os arquivos.
+Peça explicações em português e sugestões de texto na língua do manuscrito. Para os títulos fixos dos relatórios, o exportador da versão 1.1.0 aceita inglês (`en`) ou chinês (`zh`). Escolha um deles ao solicitar os arquivos.
 
 <a name="review"></a>
 

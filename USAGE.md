@@ -1,6 +1,6 @@
 # Nature Review Pro · 多语言使用教程
 
-**v1.0.0**　[下载技能 · Skill ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip)　·　[下载离线教程 · Offline HTML](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)　·　[README](README.md)
+**v1.1.0**　[下载技能 · Skill ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip)　·　[下载离线教程 · Offline HTML](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)　·　[README](README.md)
 
 第一次使用可从[一句话快评](docs/usage/zh-CN.md#p01)开始。每个语言版本包含 8 节和 12 条可直接复制的指令。下载离线版后，用浏览器打开 HTML 文件即可切换语言、复制指令、阅读练习材料或打印当前语言版本。示例材料采用英文，便于对照不同语言的讲解。
 
@@ -42,9 +42,9 @@ This fictional study compares on-time submission between students who chose to a
 
 ## 使用范围 · Scope
 
-- 九种语言均提供完整教程。v1.0.0 报告脚本的固定栏目支持中文 `zh` 和英文 `en`。可另行指定解释和替换句的语言。
-- All nine editions cover the same tasks. The v1.0.0 scripts use English (`en`) or Chinese (`zh`) headings. You can request commentary and replacement text in different languages.
-- [技能安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip)保留最初的 8 个技能文件。若要运行第 7 节的命令，请下载含练习材料的 [main 分支源代码](https://github.com/CHENHANGCN/nature-review-pro/archive/refs/heads/main.zip)。真实稿件和审稿信请保存在获准使用的非公开位置。
-- The [skill ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) contains the original eight skill files. For section 7, use the [main branch source](https://github.com/CHENHANGCN/nature-review-pro/archive/refs/heads/main.zip), which includes the examples. Keep real submissions and correspondence in an approved private workspace.
+- 九种语言均提供完整教程。v1.1.0 报告脚本的固定栏目支持中文 `zh` 和英文 `en`。可另行指定解释和替换句的语言。
+- All nine editions cover the same tasks. The v1.1.0 scripts use English (`en`) or Chinese (`zh`) headings. You can request commentary and replacement text in different languages.
+- [技能安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip)包含 8 个技能文件。若要运行第 7 节的命令，请下载含练习材料的 [main 分支源代码](https://github.com/CHENHANGCN/nature-review-pro/archive/refs/heads/main.zip)。真实稿件和审稿信请保存在获准使用的非公开位置。
+- The [skill ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) contains the eight skill files. For section 7, use the [main branch source](https://github.com/CHENHANGCN/nature-review-pro/archive/refs/heads/main.zip), which includes the examples. Keep real submissions and correspondence in an approved private workspace.
 
 [技能说明 · Skill](SKILL.md)　·　[报告格式 · Report format](references/output.md)　·　[Codex 技能文档 · Codex skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)

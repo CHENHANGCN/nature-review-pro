@@ -4,17 +4,15 @@
   "title": "Workshop attendance · practice review of v1",
   "setup": "single",
   "scope": "Fictional workshop study, original.md, abstract through conclusion.",
-  "limits": "Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.",
   "impact": "major",
-  "assessment": "The denominators make the descriptive comparison easy to check. Voluntary attendance leaves open an alternative explanation for the difference.",
+  "assessment": "On-time submission was 20 percentage points higher among attendees (70% versus 50%). Students chose whether to attend, so the comparison does not establish a workshop effect.",
   "first": "Report both proportions and describe who chose to attend. Remove the causal claim in both sections.",
   "reviews": [
     {
       "id": "R1",
       "focus": "Evidence and interpretation",
-      "summary": "The comparison is informative as a description of these participants.",
+      "summary": "The table supports a comparison of submission rates between the two groups.",
       "strength": "Each participant contributes one outcome and the group sizes are given.",
-      "limits": "Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.",
       "issues": [
         {
           "id": "R1-M1",

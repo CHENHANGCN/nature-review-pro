@@ -1,6 +1,6 @@
 # Nature Review Pro · De la revisión simulada a la verificación del manuscrito corregido
 
-[Guía de uso](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [Guía sin conexión](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[Guía de uso](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [Guía sin conexión](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · **Español** · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@ Prueba el flujo con una frase ficticia antes de compartir un manuscrito. Las sec
 
 ## 01　Instalación y primera prueba
 
-1. Descarga el [ZIP de la versión 1.0.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) y extrae la carpeta `nature-review-pro` completa. Elige una ubicación personal o de proyecto según la [guía de habilidades de Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
+1. Descarga el [ZIP de la versión 1.1.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) y extrae la carpeta `nature-review-pro` completa. Elige una ubicación personal o de proyecto según la [guía de habilidades de Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - Carpeta del proyecto　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ Propón una frase en inglés para sustituirla.
 
 Indica el nombre y la fecha de la versión. En una primera lectura independiente, guarda aparte las evaluaciones anteriores. Usa materiales desidentificados en un entorno autorizado. Mantén los originales inéditos, la correspondencia y los datos personales fuera del repositorio público y de Issues. Esta simulación no predice decisiones editoriales.
 
-Puedes pedir explicaciones en español y cambios en el idioma del manuscrito. En la versión 1.0.0, el exportador ofrece encabezados fijos en inglés (`en`) y chino (`zh`). Elige uno para los archivos.
+Puedes pedir explicaciones en español y cambios en el idioma del manuscrito. En la versión 1.1.0, el exportador ofrece encabezados fijos en inglés (`en`) y chino (`zh`). Elige uno para los archivos.
 
 <a name="review"></a>
 

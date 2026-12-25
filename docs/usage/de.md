@@ -1,6 +1,6 @@
 # Nature Review Pro · Vom simulierten Gutachten zur Prüfung der Überarbeitung
 
-[Anleitung](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [Offline-Anleitung](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[Anleitung](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [Offline-Anleitung](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · **Deutsch** · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@ Probieren Sie den Ablauf zuerst mit einem erfundenen Satz aus. Abschnitt 1 und 2
 
 ## 01　Installation und erster Test
 
-1. Laden Sie die [ZIP-Datei für v1.0.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) herunter und entpacken Sie den vollständigen Ordner `nature-review-pro`. Wählen Sie laut [Codex-Anleitung für Skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) einen persönlichen oder einen projektbezogenen Speicherort.
+1. Laden Sie die [ZIP-Datei für v1.1.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) herunter und entpacken Sie den vollständigen Ordner `nature-review-pro`. Wählen Sie laut [Codex-Anleitung für Skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) einen persönlichen oder einen projektbezogenen Speicherort.
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - Projektverzeichnis　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ Rechnung und die Kausalaussage. Schlage einen englischen Ersatzsatz vor.
 
 Benennen Sie Datei und Versionsdatum. Bewahren Sie frühere Kommentare für eine unabhängige Erstlektüre getrennt auf. Verwenden Sie deidentifizierte Unterlagen in einer zugelassenen Umgebung. Unveröffentlichte Manuskripte, Korrespondenz und personenbezogene Daten gehören weder in ein öffentliches Repository noch in Issues. Die Simulation erlaubt keine Vorhersage der redaktionellen Entscheidung.
 
-Sie können Erläuterungen auf Deutsch und Änderungsvorschläge in der Manuskriptsprache anfordern. Für die festen Überschriften der exportierten Berichte bietet v1.0.0 Englisch (`en`) und Chinesisch (`zh`) an.
+Sie können Erläuterungen auf Deutsch und Änderungsvorschläge in der Manuskriptsprache anfordern. Für die festen Überschriften der exportierten Berichte bietet v1.1.0 Englisch (`en`) und Chinesisch (`zh`) an.
 
 <a name="review"></a>
 

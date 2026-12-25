@@ -10,8 +10,6 @@ The abstract now gives the correct comparison. The conclusion still makes the or
 
 **Scope**　Fictional comments.md, original.md and revised.md, including both summaries.
 
-**Limits**　Only group counts and the description of voluntary attendance are available. No individual records or adjustment model were supplied.
-
 ## Itemized checks
 
 #### C1.1   Reviewer 1, comment 1. State the group counts and the absolute difference in the abstract.

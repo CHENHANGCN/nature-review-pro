@@ -1,6 +1,6 @@
 # Nature Review Pro · From a first review to a checked revision
 
-[User guide](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [Offline guide](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[User guide](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [Offline guide](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · **English** · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · [Français](fr.md) · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@ Try one sentence before sharing a manuscript. Sections 1 and 2 cover setup and m
 
 ## 01　Install and run a first check
 
-1. Download the [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip). Extract the entire `nature-review-pro` folder into one of the locations in the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Choose a personal or a project installation.
+1. Download the [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip). Extract the entire `nature-review-pro` folder into one of the locations in the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Choose a personal or a project installation.
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - Project directory　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ sentence.
 
 Name the version and date. Keep earlier comments separate during a fresh independent review. Use de-identified materials only in an approved workspace. Keep manuscripts, review letters and personal data out of public repositories and issues. A mock review cannot predict an editorial decision.
 
-Specify the language for discussion and keep replacements in the manuscript language. The v1.0.0 exporter offers two sets of fixed report labels, English (`en`) and Chinese (`zh`). Choose one for file output.
+Specify the language for discussion and keep replacements in the manuscript language. The v1.1.0 exporter offers two sets of fixed report labels, English (`en`) and Chinese (`zh`). Choose one for file output.
 
 <a name="review"></a>
 

@@ -1,6 +1,6 @@
 # Nature Review Pro · De la relecture simulée à la vérification des corrections
 
-[Guide d’utilisation](../../USAGE.md) · [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [Guide hors ligne](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[Guide d’utilisation](../../USAGE.md) · [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [Guide hors ligne](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](zh-CN.md) · [繁體中文](zh-TW.md) · [English](en.md) · [日本語](ja.md) · [한국어](ko.md) · [Español](es.md) · **Français** · [Deutsch](de.md) · [Português (Brasil)](pt-BR.md)
 
@@ -31,7 +31,7 @@ Essayez d’abord une phrase fictive. Les sections 1 et 2 présentent l’instal
 
 ## 01　Installer le module et faire un essai
 
-1. Téléchargez [l’archive v1.0.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) et extrayez le dossier `nature-review-pro` en entier. Choisissez un emplacement personnel ou propre au projet dans le [guide des compétences de Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
+1. Téléchargez [l’archive v1.1.0](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) et extrayez le dossier `nature-review-pro` en entier. Choisissez un emplacement personnel ou propre au projet dans le [guide des compétences de Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills).
    - Windows　`%USERPROFILE%\.agents\skills\nature-review-pro\SKILL.md`
    - macOS / Linux　`~/.agents/skills/nature-review-pro/SKILL.md`
    - Racine du projet　`.agents/skills/nature-review-pro/SKILL.md`
@@ -67,7 +67,7 @@ formulation causale, puis proposez une phrase de remplacement en anglais.
 
 Précisez le nom et la date de la version. Pour une première lecture indépendante, gardez les avis antérieurs à part. Utilisez des documents désidentifiés dans un espace autorisé. Gardez manuscrits inédits, courriers et données personnelles hors du dépôt public et des Issues. La simulation ne prédit pas la décision de la revue.
 
-Vous pouvez demander une explication en français et des reformulations dans la langue du manuscrit. La version 1.0.0 propose deux langues pour les intitulés fixes du rapport exporté, l’anglais (`en`) et le chinois (`zh`).
+Vous pouvez demander une explication en français et des reformulations dans la langue du manuscrit. La version 1.1.0 propose deux langues pour les intitulés fixes du rapport exporté, l’anglais (`en`) et le chinois (`zh`).
 
 <a name="review"></a>
 

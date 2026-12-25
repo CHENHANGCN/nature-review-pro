@@ -2,11 +2,13 @@
 
 面向科研作者的 Codex 技能，可用于投稿前模拟审稿、起草逐条回复和复核修订稿。报告将每条意见对应到稿件位置、证据、建议改法和验收条件，便于作者决定先改什么。
 
-[下载 v1.0.0 安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip) · [技能说明](SKILL.md) · [English](#english)
+[下载 v1.1.0 安装包](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip) · [技能说明](SKILL.md) · [English](#english)
+
+**v1.1.0**　审稿先给判断和依据，明确哪些原句值得保留。报告合并重复的核查说明，改写时保留关键阴性结果和必要的限定。
 
 ## 多语言使用教程 · User guides
 
-[教程总览与练习材料 · Start here](USAGE.md)　·　[下载离线教程 · Offline HTML](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0-guide.html)
+[教程总览与练习材料 · Start here](USAGE.md)　·　[下载离线教程 · Offline HTML](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0-guide.html)
 
 [简体中文](docs/usage/zh-CN.md) · [繁體中文](docs/usage/zh-TW.md) · [English](docs/usage/en.md) · [日本語](docs/usage/ja.md) · [한국어](docs/usage/ko.md) · [Español](docs/usage/es.md) · [Français](docs/usage/fr.md) · [Deutsch](docs/usage/de.md) · [Português (Brasil)](docs/usage/pt-BR.md)
 
@@ -62,7 +64,9 @@ python -m pip install python-docx
 
 Nature Review Pro is a Codex skill for mock peer review, point-by-point responses and revision checks. It links each concern to a manuscript location, an action and a way to verify the change.
 
-Download the [v1.0.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.0.0/nature-review-pro-v1.0.0.zip), extract the `nature-review-pro` folder into `~/.agents/skills/` or the project’s `.agents/skills/` directory, as described in the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Keep any working installation in `$CODEX_HOME/skills`. Restart Codex if the skill does not appear. Attach your materials in a new conversation and try this prompt.
+Version 1.1.0 leads with the finding, identifies wording worth keeping and combines repeated scope notes. Suggested edits preserve negative findings and uncertainty that affects interpretation.
+
+Download the [v1.1.0 ZIP](https://github.com/CHENHANGCN/nature-review-pro/releases/download/v1.1.0/nature-review-pro-v1.1.0.zip), extract the `nature-review-pro` folder into `~/.agents/skills/` or the project’s `.agents/skills/` directory, as described in the [Codex skills guide](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills). Keep any working installation in `$CODEX_HOME/skills`. Restart Codex if the skill does not appear. Attach your materials in a new conversation and try this prompt.
 
 > $nature-review-pro Review this manuscript and its figures. Check the main claims against the reported results, flag any evidence you could not verify, and suggest replacement wording in order of priority. Write the report in English.
 

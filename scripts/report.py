@@ -11,8 +11,8 @@ IMPACT = {
     "critical": ("核心论证尚未成立", "Central claim unresolved"),
     "major": ("建议实质性修订", "Substantive revision"),
     "local": ("建议局部修订", "Local revision"),
-    "clear": ("本次未见实质性障碍", "No substantive obstacle identified"),
-    "unknown": ("现有材料不足以判断", "Insufficient material"),
+    "clear": ("无待处理问题", "No outstanding issues"),
+    "unknown": ("整体判断待核", "Overall assessment pending"),
 }
 KIND = {
     "text": ("文字", "Text"), "figure": ("图表", "Display"),
@@ -36,7 +36,7 @@ MODES = {
 }
 SETUPS = {
     "isolated": ("各视角在独立上下文中审读同一版本。", "Reviewers read the same version in isolated contexts."),
-    "shared": ("以下视角在同一上下文中完成，无法保证独立性。", "These perspectives shared a context. Independence cannot be assumed."),
+    "shared": ("各视角共用同一上下文。", "All perspectives shared one context."),
     "single": ("单视角审读。", "Single perspective."),
 }
 
@@ -79,9 +79,13 @@ def references(item, known):
 
 
 def validate(d, revision=None):
-    fields(d, "title", "language", "mode", "scope", "limits", "assessment", "impact", "first")
+    fields(d, "title", "language", "mode", "scope", "assessment", "impact")
     require(d["language"] in ("zh", "en") and d["mode"] in MODES, "Unknown language or mode")
     require(d["impact"] in IMPACT, "Unknown impact")
+    if d["impact"] == "unknown" or "limits" in d:
+        fields(d, "limits")
+    if d["impact"] in ("critical", "major", "local") or "first" in d:
+        fields(d, "first")
     for key in ("ruling", "letter"):
         if key in d:
             fields(d, key)
@@ -102,7 +106,9 @@ def validate(d, revision=None):
         require(reports and d.get("setup") in SETUPS, "Specify reports and their actual setup")
         require((len(reports) == 1) == (d["setup"] == "single"), "Review count and setup disagree")
         for r in reports:
-            fields(r, "id", "focus", "summary", "strength", "limits")
+            fields(r, "id", "focus", "summary", "strength")
+            if "limits" in r:
+                fields(r, "limits")
             name = r["id"]
             require(re.fullmatch(r"R[1-9]\d*", name) and name not in reviewers, f"Invalid or repeated reviewer {name}")
             reviewers.add(name)
@@ -192,7 +198,7 @@ def build(d):
     add("title", d["title"])
     add("lead", label(IMPACT, d["impact"]), label(MODES, mode))
     add("text", d["assessment"])
-    add("text", d["first"], tr("优先处理", "Priority"))
+    optional(d, "first", "优先处理", "Priority")
     if d["tasks"]:
         counts = [label(KIND, k) + " " + str(sum(t["kind"] == k for t in d["tasks"]))
                   for k in KIND if any(t["kind"] == k for t in d["tasks"])]
@@ -201,7 +207,21 @@ def build(d):
     if mode == "review":
         scope += " " + label(SETUPS, d["setup"])
     add("meta", scope, tr("审读范围", "Scope"))
-    add("meta", d["limits"], tr("核查边界", "Limits"))
+    # Preserve the submitted reports. Group identical scope notes only for display.
+    scope_notes = {d["scope"].strip()}
+    if "limits" in d and d["limits"].strip() not in scope_notes:
+        add("meta", d["limits"], tr("核查说明", "Scope note"))
+        scope_notes.add(d["limits"].strip())
+    if mode == "review":
+        notes = {}
+        for r in d["reviews"]:
+            note = r.get("limits", "").strip()
+            if note and note not in scope_notes:
+                notes.setdefault(note, []).append(r["id"])
+        for note, ids in notes.items():
+            if len(ids) > 1:
+                add("meta", note, sep(ids) + tr(" 核查说明", " scope note"))
+                scope_notes.add(note)
     if d.get("consensus"):
         add("h2", tr("独立评审的共同发现", "Independent agreement"))
         for grp in d["consensus"]:
@@ -216,7 +236,8 @@ def build(d):
             add("section", r["id"] + "   " + r["focus"])
             add("text", r["summary"])
             add("text", r["strength"], tr("值得保留", "Strength"))
-            add("meta", r["limits"], tr("范围", "Scope"))
+            if "limits" in r and r["limits"].strip() not in scope_notes:
+                add("meta", r["limits"], tr("核查说明", "Scope note"))
             for marker, caption in [("-M", tr("主要问题", "Major concerns")), ("-m", tr("次要问题", "Minor comments"))]:
                 found = [i for i in r["issues"] if marker in i["id"]]
                 if not found:
@@ -230,8 +251,6 @@ def build(d):
                     add("text", i["reason"])
                     add("text", i["test"], tr("修改与核对", "Resolution"))
                     optional(i, "rewrite", "改写建议", "Suggested text", "quote")
-            if not r["issues"]:
-                add("text", tr("所阅材料内未发现可定位的修订问题。", "No actionable issues identified within scope."))
     else:
         add("section", tr("逐条回复", "Point-by-point response") if mode == "response" else tr("逐条复核", "Itemized checks"))
         for i in d["comments"]:
